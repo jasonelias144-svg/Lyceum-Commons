@@ -15,7 +15,7 @@ handbook; they never loosen it.
 ## Who decides
 
 The founder decides what this project is for and who works on it. The technical
-lead (Claude) decides everything about the code, and records an approval on
+lead (Codex, acting) decides everything about the code, and records an approval on
 every pull request before it merges (P4). Intent questions go to the founder (P5).
 
 ## This repository
